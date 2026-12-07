@@ -1,63 +1,74 @@
+<div align="center">
 
-# HubSpot AI Automation System
+<a href="https://guidexcrm.com"><img src="https://img.shields.io/badge/GuidexCRM-Solutions-0b1f3a?style=for-the-badge" alt="GuidexCRM Solutions"></a>
 
-## 📌 Overview
+# HubSpot + AI Voice Agent Automation System
 
-A complete CRM transformation project where we optimized HubSpot and implemented AI-powered automation workflows.
+**From a messy CRM to automated qualification, follow-ups and review collection**
 
----
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![AI Voice Agent](https://img.shields.io/badge/AI%20Voice%20Agent-111827?style=flat-square) ![Trustpilot](https://img.shields.io/badge/Trustpilot-00B67A?style=flat-square&logo=trustpilot&logoColor=white)
 
-## 🚧 Problem
+</div>
 
-- Messy CRM setup
-- Poor lead tracking
-- Manual follow-ups
-- No automation
-- Low visibility into pipeline
+| 📋 Project snapshot | |
+|---|---|
+| **Industry** | Precious metals, direct-to-consumer (US) |
+| **Platform** | HubSpot + NLP voice agent |
+| **Scope** | CRM restructure, workflows, AI calling, Trustpilot integration |
+| **Headline result** | Faster response times and automatically qualified leads |
 
----
+## 🚧 The challenge
 
-## ⚙️ Solution
+- Messy CRM setup with poor lead tracking
+- Manual follow-ups and no automation
+- Low visibility into the pipeline
 
-### CRM Restructuring
-- Cleaned and reorganized HubSpot
-- Designed structured pipelines
-- Created custom properties
+## ⚙️ What we built
 
-### Automation Workflows
-- Lead nurturing workflows
-- Task automation
+**CRM restructure**
+- Cleaned and reorganised HubSpot
+- Structured pipelines and custom properties
+
+**Automation workflows**
+- Lead nurturing and task automation
 - Logic-based triggers
 
-### AI Voice Agent
+**AI voice agent**
 - NLP-based outbound calling
-- Lead qualification automation
+- Automatic lead qualification written back to HubSpot
 
-### Integration
-- Trustpilot integration with CRM
+**Integration**
+- Trustpilot connected to the CRM
+
+## 🔄 How it flows
+
+```mermaid
+flowchart LR
+A[New lead]:::g --> B[HubSpot]:::g --> C[AI voice agent call]:::g --> D{Qualified?}:::g
+D -- Yes --> E[Pipeline + rep task]:::g
+D -- Not yet --> F[Nurture workflow]:::g
+classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
+```
+
+## 🚀 Results
+
+- ✅ Faster first response to every lead
+- ✅ Better lead qualification without manual calling
+- ✅ Automated follow-ups
+- ✅ Clear pipeline visibility for management
 
 ---
 
-## 🔄 System Flow
+<div align="center">
 
-Leads → HubSpot → AI Voice Agent → Qualification → Pipeline → Follow-ups
-<img width="427" height="167" alt="image" src="https://github.com/user-attachments/assets/dc0e12ad-f0d5-4733-adaf-78454032071f" />
+### Need a system like this?
 
+We build, clean up and automate CRMs for teams in the US, UK, Australia, Europe and India.
 
----
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
 
-## 🧠 Tech Stack
+<sub>Built by <a href="https://github.com/GuidexCRM25">GuidexCRM Solutions</a> · Client names are kept confidential</sub>
 
-- HubSpot
-- NLP / AI
-- Automation Workflows
-- API Integrations
-
----
-
-## 🚀 Outcome
-
-- Faster response time
-- Improved lead qualification
-- Automated follow-ups
-- Better CRM visibility
+</div>
